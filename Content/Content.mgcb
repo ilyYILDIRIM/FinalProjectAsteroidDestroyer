@@ -1,0 +1,25 @@
+
+#----------------------------- Global Properties ----------------------------#
+
+/outputDir:bin/$(Platform)
+/intermediateDir:obj/$(Platform)
+/platform:DesktopGL
+/config:
+/profile:Reach
+/compress:False
+
+#-------------------------------- References --------------------------------#
+
+
+#---------------------------------- Content ---------------------------------#
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:meteor.png
+
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:background.png
+
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:spaceship.png
